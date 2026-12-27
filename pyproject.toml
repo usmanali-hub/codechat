@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codechat"
+version = "0.1.0"
+description = "Chat with a codebase: AST-chunked BM25 retrieval with file:line citations, standard library only"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["codechat"]
